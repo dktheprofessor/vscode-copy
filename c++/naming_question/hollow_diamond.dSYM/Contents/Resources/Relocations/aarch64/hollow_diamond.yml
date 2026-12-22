@@ -2,8 +2,8 @@
 triple:          'arm64-apple-darwin'
 binary-path:     '/Users/dktheprofessor/Documents/vscode-copy/c++/naming_question/hollow_diamond'
 relocations:
-  - { offset: 0x4593, size: 0x8, addend: 0x0, symName: __ZStL8__ioinit, symObjAddr: 0x31AA2, symBinAddr: 0x100008000, symSize: 0x0 }
-  - { offset: 0x46B4, size: 0x8, addend: 0x0, symName: __GLOBAL__sub_I_hollow_diamond.c__, symObjAddr: 0xF0, symBinAddr: 0x10000077C, symSize: 0x14 }
-  - { offset: 0x46CB, size: 0x8, addend: 0x0, symName: __Z41__static_initialization_and_destruction_0v, symObjAddr: 0xB4, symBinAddr: 0x100000740, symSize: 0x3C }
-  - { offset: 0x46E9, size: 0x8, addend: 0x0, symName: _main, symObjAddr: 0x0, symBinAddr: 0x1000006A0, symSize: 0xA0 }
+  - { offset: 0x4593, size: 0x8, addend: 0x0, symName: __ZStL8__ioinit, symObjAddr: 0x31CBA, symBinAddr: 0x100008000, symSize: 0x0 }
+  - { offset: 0x46B4, size: 0x8, addend: 0x0, symName: __GLOBAL__sub_I_hollow_diamond.c__, symObjAddr: 0x108, symBinAddr: 0x100000790, symSize: 0x14 }
+  - { offset: 0x46CB, size: 0x8, addend: 0x0, symName: __Z41__static_initialization_and_destruction_0v, symObjAddr: 0xCC, symBinAddr: 0x100000754, symSize: 0x3C }
+  - { offset: 0x46E9, size: 0x8, addend: 0x0, symName: _main, symObjAddr: 0x0, symBinAddr: 0x1000006A0, symSize: 0xB4 }
 ...
